@@ -1,0 +1,306 @@
+{
+ "scenes": 105,
+ "grid_not_found": 0,
+ "orientation_correct": 105,
+ "letters": 16036,
+ "accuracy_full": 0.9875,
+ "accuracy_template_only": 0.9617,
+ "truth_in_top3": 0.9993,
+ "words_hidden": 840,
+ "words_found": 832,
+ "of_them_uncertain": 31,
+ "absent_words_tested": 420,
+ "absent_words_wrongly_found": 0,
+ "confused_pairs_full": [
+  {
+   "pair": "H/M",
+   "errors": 65
+  },
+  {
+   "pair": "I/J",
+   "errors": 32
+  },
+  {
+   "pair": "M/N",
+   "errors": 28
+  },
+  {
+   "pair": "D/O",
+   "errors": 23
+  },
+  {
+   "pair": "O/Q",
+   "errors": 13
+  },
+  {
+   "pair": "B/S",
+   "errors": 8
+  },
+  {
+   "pair": "P/R",
+   "errors": 6
+  },
+  {
+   "pair": "K/X",
+   "errors": 3
+  },
+  {
+   "pair": "K/N",
+   "errors": 3
+  },
+  {
+   "pair": "G/Q",
+   "errors": 3
+  }
+ ],
+ "confused_pairs_template_only": [
+  {
+   "pair": "O/Q",
+   "errors": 175
+  },
+  {
+   "pair": "V/Y",
+   "errors": 100
+  },
+  {
+   "pair": "I/J",
+   "errors": 86
+  },
+  {
+   "pair": "H/M",
+   "errors": 64
+  },
+  {
+   "pair": "K/X",
+   "errors": 53
+  },
+  {
+   "pair": "K/R",
+   "errors": 38
+  },
+  {
+   "pair": "M/N",
+   "errors": 28
+  },
+  {
+   "pair": "B/R",
+   "errors": 19
+  },
+  {
+   "pair": "D/O",
+   "errors": 13
+  },
+  {
+   "pair": "B/E",
+   "errors": 9
+  }
+ ],
+ "per_font": {
+  "LiberationSans-Bold": {
+   "letters": 2472,
+   "full": 0.9956,
+   "template_only": 0.9972
+  },
+  "FreeSansBold": {
+   "letters": 2077,
+   "full": 0.9952,
+   "template_only": 0.9668
+  },
+  "FiraSans-Bold": {
+   "letters": 2236,
+   "full": 0.9714,
+   "template_only": 0.9575
+  },
+  "GilliusADF-Bold": {
+   "letters": 2076,
+   "full": 0.9566,
+   "template_only": 0.9485
+  },
+  "Loma-Bold": {
+   "letters": 2567,
+   "full": 0.9961,
+   "template_only": 0.9505
+  },
+  "ArchivoBlack-Regular": {
+   "letters": 2222,
+   "full": 0.9946,
+   "template_only": 0.9676
+  },
+  "ComicRelief-Bold": {
+   "letters": 2386,
+   "full": 0.9983,
+   "template_only": 0.9426
+  }
+ },
+ "note": "all fonts except LiberationSans-Bold are unknown to the reader",
+ "error_examples": [
+  {
+   "true": "M",
+   "read": "H",
+   "font": "GilliusADF-Bold.otf",
+   "cell_px": 37.3,
+   "candidates": [
+    [
+     "H",
+     0.854
+    ],
+    [
+     "N",
+     0.806
+    ],
+    [
+     "M",
+     0.791
+    ]
+   ],
+   "confidence": 0.53
+  },
+  {
+   "true": "J",
+   "read": "I",
+   "font": "FiraSans-Bold.ttf",
+   "cell_px": 42.0,
+   "candidates": [
+    [
+     "I",
+     0.87
+    ],
+    [
+     "J",
+     0.826
+    ],
+    [
+     "T",
+     0.665
+    ]
+   ],
+   "confidence": 0.54
+  },
+  {
+   "true": "M",
+   "read": "N",
+   "font": "FiraSans-Bold.ttf",
+   "cell_px": 39.7,
+   "candidates": [
+    [
+     "N",
+     0.737
+    ],
+    [
+     "M",
+     0.731
+    ],
+    [
+     "H",
+     0.691
+    ]
+   ],
+   "confidence": 0.21
+  },
+  {
+   "true": "D",
+   "read": "O",
+   "font": "LiberationSans-Bold.ttf",
+   "cell_px": 27.8,
+   "candidates": [
+    [
+     "O",
+     0.866
+    ],
+    [
+     "D",
+     0.856
+    ],
+    [
+     "B",
+     0.774
+    ]
+   ],
+   "confidence": 0.36
+  },
+  {
+   "true": "O",
+   "read": "Q",
+   "font": "FiraSans-Bold.ttf",
+   "cell_px": 47.4,
+   "candidates": [
+    [
+     "Q",
+     0.899
+    ],
+    [
+     "O",
+     0.883
+    ],
+    [
+     "G",
+     0.842
+    ]
+   ],
+   "confidence": 0.44
+  },
+  {
+   "true": "R",
+   "read": "P",
+   "font": "GilliusADF-Bold.otf",
+   "cell_px": 37.3,
+   "candidates": [
+    [
+     "P",
+     0.803
+    ],
+    [
+     "R",
+     0.793
+    ],
+    [
+     "H",
+     0.749
+    ]
+   ],
+   "confidence": 0.29
+  },
+  {
+   "true": "B",
+   "read": "S",
+   "font": "FiraSans-Bold.ttf",
+   "cell_px": 32.2,
+   "candidates": [
+    [
+     "S",
+     0.802
+    ],
+    [
+     "O",
+     0.748
+    ],
+    [
+     "B",
+     0.732
+    ]
+   ],
+   "confidence": 0.46
+  },
+  {
+   "true": "K",
+   "read": "H",
+   "font": "ArchivoBlack-Regular.ttf",
+   "cell_px": 35.4,
+   "candidates": [
+    [
+     "H",
+     0.726
+    ],
+    [
+     "K",
+     0.712
+    ],
+    [
+     "N",
+     0.707
+    ]
+   ],
+   "confidence": 0.21
+  }
+ ]
+}

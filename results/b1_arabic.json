@@ -1,0 +1,126 @@
+{
+ "per_font": {
+  "Amiri (in templates)": {
+   "letters": 1418,
+   "accuracy": 0.9795,
+   "sheets_missed": 0
+  },
+  "Noto Sans Arabic": {
+   "letters": 1488,
+   "accuracy": 0.9886,
+   "sheets_missed": 0
+  },
+  "Noto Kufi": {
+   "letters": 1511,
+   "accuracy": 0.9702,
+   "sheets_missed": 0
+  },
+  "Almarai": {
+   "letters": 1526,
+   "accuracy": 0.9476,
+   "sheets_missed": 0
+  },
+  "FreeSerif": {
+   "letters": 1311,
+   "accuracy": 0.8619,
+   "sheets_missed": 0
+  }
+ },
+ "accuracy": 0.9515,
+ "errors": 352,
+ "errors_same_body_wrong_dots": 107,
+ "words": {
+  "hidden": 480,
+  "found": 395,
+  "absent_wrongly_found": 0
+ },
+ "confused_pairs": [
+  {
+   "pair": "ه ي",
+   "errors": 66
+  },
+  {
+   "pair": "ج ح",
+   "errors": 58
+  },
+  {
+   "pair": "س ص",
+   "errors": 39
+  },
+  {
+   "pair": "ر و",
+   "errors": 37
+  },
+  {
+   "pair": "ه و",
+   "errors": 28
+  },
+  {
+   "pair": "ف ي",
+   "errors": 22
+  },
+  {
+   "pair": "ح خ",
+   "errors": 20
+  },
+  {
+   "pair": "ر ي",
+   "errors": 15
+  },
+  {
+   "pair": "ع غ",
+   "errors": 12
+  },
+  {
+   "pair": "ت ث",
+   "errors": 10
+  }
+ ],
+ "cell_size": [
+  {
+   "cell_px": 16,
+   "letter_accuracy": 0.5025,
+   "dots_counted_right": 0.1515
+  },
+  {
+   "cell_px": 20,
+   "letter_accuracy": 0.6275,
+   "dots_counted_right": 0.3788
+  },
+  {
+   "cell_px": 24,
+   "letter_accuracy": 0.8,
+   "dots_counted_right": 0.6263
+  },
+  {
+   "cell_px": 28,
+   "letter_accuracy": 0.86,
+   "dots_counted_right": 0.7525
+  },
+  {
+   "cell_px": 32,
+   "letter_accuracy": 0.9075,
+   "dots_counted_right": 0.8081
+  },
+  {
+   "cell_px": 36,
+   "letter_accuracy": 0.9525,
+   "dots_counted_right": 0.9091
+  },
+  {
+   "cell_px": 42,
+   "letter_accuracy": 0.9725,
+   "dots_counted_right": 0.9646
+  },
+  {
+   "cell_px": 48,
+   "letter_accuracy": 0.9875,
+   "dots_counted_right": 0.9949
+  },
+  {
+   "cell_px": 56,
+   "letter_accuracy": 0.995,
+   "dots_counted_right": 0.9949
+  }
+ ]
+}

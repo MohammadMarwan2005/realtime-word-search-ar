@@ -1,0 +1,5 @@
+# only for the tests, the experiments and for drawing new sheets/templates
+-r requirements.txt
+pytest
+pillow
+matplotlib

@@ -1,0 +1,65 @@
+{
+ "homography_dlt": {
+  "max_difference_px": 0.014823915371948715,
+  "ms": 0.87,
+  "opencv_ms": 1.86
+ },
+ "homography_ransac": {
+  "outliers": 52,
+  "outliers_kept": 0,
+  "opencv_outliers_kept": 0,
+  "max_difference_px": 0.011735006167214124,
+  "ms": 6.76,
+  "opencv_ms": 1.04
+ },
+ "warp": {
+  "mean_difference": 0.0003606851208847737,
+  "max_difference": 1,
+  "ms": 75.8,
+  "opencv_ms": 1.73
+ },
+ "ncc": {
+  "max_difference": 6.423594539119778e-05,
+  "same_best_position": true,
+  "ms": 324.01,
+  "opencv_ms": 9.5
+ },
+ "erode": {
+  "different_pixels": 0,
+  "ms": 3.46,
+  "opencv_ms": 0.52
+ },
+ "dilate": {
+  "different_pixels": 0,
+  "ms": 3.22,
+  "opencv_ms": 0.39
+ },
+ "opening": {
+  "different_pixels": 0,
+  "ms": 6.37,
+  "opencv_ms": 0.81
+ },
+ "closing": {
+  "different_pixels": 0,
+  "ms": 6.38,
+  "opencv_ms": 0.69
+ },
+ "components_4": {
+  "count": 12106,
+  "opencv_count": 12106,
+  "same_partition": true,
+  "ms": 38.27,
+  "opencv_ms": 1.8
+ },
+ "components_8": {
+  "count": 11069,
+  "opencv_count": 11069,
+  "same_partition": true,
+  "ms": 38.89,
+  "opencv_ms": 1.28
+ },
+ "light_change": {
+  "ssd_same_letter": 5198.968364197531,
+  "ncc_same_letter": 0.999970788452128
+ }
+}

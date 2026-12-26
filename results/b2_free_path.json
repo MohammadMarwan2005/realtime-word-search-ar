@@ -1,0 +1,10 @@
+{
+ "grid": "16x16",
+ "words": 10,
+ "sheets": 200,
+ "ms_median": 0.53,
+ "ms_max": 11.53,
+ "sheets_with_every_hidden_path_found": 200,
+ "words_with_several_paths": 1092,
+ "frame_budget_ms_at_15_fps": 66.7
+}

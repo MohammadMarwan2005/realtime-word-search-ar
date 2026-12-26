@@ -1,0 +1,305 @@
+{
+ "note": "simulated 1280x720 frames; letters read with the true grid position",
+ "filters": [
+  {
+   "noise": "gaussian",
+   "level": 10,
+   "filter": "none",
+   "psnr_db": 29.01,
+   "ms": 0.002,
+   "letter_accuracy": 0.9948
+  },
+  {
+   "noise": "gaussian",
+   "level": 10,
+   "filter": "gaussian",
+   "psnr_db": 32.8,
+   "ms": 0.183,
+   "letter_accuracy": 0.9911
+  },
+  {
+   "noise": "gaussian",
+   "level": 10,
+   "filter": "median",
+   "psnr_db": 33.17,
+   "ms": 0.168,
+   "letter_accuracy": 0.9941
+  },
+  {
+   "noise": "gaussian",
+   "level": 10,
+   "filter": "bilateral",
+   "psnr_db": 34.09,
+   "ms": 1.815,
+   "letter_accuracy": 0.9963
+  },
+  {
+   "noise": "gaussian",
+   "level": 25,
+   "filter": "none",
+   "psnr_db": 21.25,
+   "ms": 0.002,
+   "letter_accuracy": 0.965
+  },
+  {
+   "noise": "gaussian",
+   "level": 25,
+   "filter": "gaussian",
+   "psnr_db": 27.3,
+   "ms": 0.165,
+   "letter_accuracy": 0.9866
+  },
+  {
+   "noise": "gaussian",
+   "level": 25,
+   "filter": "median",
+   "psnr_db": 27.66,
+   "ms": 0.168,
+   "letter_accuracy": 0.9839
+  },
+  {
+   "noise": "gaussian",
+   "level": 25,
+   "filter": "bilateral",
+   "psnr_db": 27.11,
+   "ms": 1.862,
+   "letter_accuracy": 0.9599
+  },
+  {
+   "noise": "gaussian",
+   "level": 40,
+   "filter": "none",
+   "psnr_db": 17.23,
+   "ms": 0.002,
+   "letter_accuracy": 0.9466
+  },
+  {
+   "noise": "gaussian",
+   "level": 40,
+   "filter": "gaussian",
+   "psnr_db": 23.58,
+   "ms": 0.174,
+   "letter_accuracy": 0.9842
+  },
+  {
+   "noise": "gaussian",
+   "level": 40,
+   "filter": "median",
+   "psnr_db": 24.18,
+   "ms": 0.162,
+   "letter_accuracy": 0.9681
+  },
+  {
+   "noise": "gaussian",
+   "level": 40,
+   "filter": "bilateral",
+   "psnr_db": 21.51,
+   "ms": 1.811,
+   "letter_accuracy": 0.9519
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.01,
+   "filter": "none",
+   "psnr_db": 24.37,
+   "ms": 0.002,
+   "letter_accuracy": 0.9826
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.01,
+   "filter": "gaussian",
+   "psnr_db": 30.81,
+   "ms": 0.16,
+   "letter_accuracy": 0.9853
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.01,
+   "filter": "median",
+   "psnr_db": 37.02,
+   "ms": 0.159,
+   "letter_accuracy": 0.9941
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.01,
+   "filter": "bilateral",
+   "psnr_db": 24.71,
+   "ms": 1.978,
+   "letter_accuracy": 0.9768
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.03,
+   "filter": "none",
+   "psnr_db": 19.63,
+   "ms": 0.002,
+   "letter_accuracy": 0.9381
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.03,
+   "filter": "gaussian",
+   "psnr_db": 27.06,
+   "ms": 0.167,
+   "letter_accuracy": 0.9698
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.03,
+   "filter": "median",
+   "psnr_db": 36.02,
+   "ms": 0.192,
+   "letter_accuracy": 0.9908
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.03,
+   "filter": "bilateral",
+   "psnr_db": 20.07,
+   "ms": 2.184,
+   "letter_accuracy": 0.9325
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.06,
+   "filter": "none",
+   "psnr_db": 16.63,
+   "ms": 0.002,
+   "letter_accuracy": 0.9004
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.06,
+   "filter": "gaussian",
+   "psnr_db": 24.19,
+   "ms": 0.172,
+   "letter_accuracy": 0.9212
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.06,
+   "filter": "median",
+   "psnr_db": 34.56,
+   "ms": 0.189,
+   "letter_accuracy": 0.9808
+  },
+  {
+   "noise": "salt_pepper",
+   "level": 0.06,
+   "filter": "bilateral",
+   "psnr_db": 17.07,
+   "ms": 2.375,
+   "letter_accuracy": 0.8921
+  }
+ ],
+ "thresholds": [
+  {
+   "light": 0,
+   "shadow": 0,
+   "threshold": "otsu",
+   "letter_accuracy": 0.9956
+  },
+  {
+   "light": 0,
+   "shadow": 0,
+   "threshold": "adaptive",
+   "letter_accuracy": 0.9926
+  },
+  {
+   "light": 0,
+   "shadow": 0,
+   "threshold": "normalized",
+   "letter_accuracy": 0.9919
+  },
+  {
+   "light": 0.5,
+   "shadow": 0.0,
+   "threshold": "otsu",
+   "letter_accuracy": 0.9659
+  },
+  {
+   "light": 0.5,
+   "shadow": 0.0,
+   "threshold": "adaptive",
+   "letter_accuracy": 0.9914
+  },
+  {
+   "light": 0.5,
+   "shadow": 0.0,
+   "threshold": "normalized",
+   "letter_accuracy": 0.9919
+  },
+  {
+   "light": 0.6,
+   "shadow": 0.4,
+   "threshold": "otsu",
+   "letter_accuracy": 0.6924
+  },
+  {
+   "light": 0.6,
+   "shadow": 0.4,
+   "threshold": "adaptive",
+   "letter_accuracy": 0.9894
+  },
+  {
+   "light": 0.6,
+   "shadow": 0.4,
+   "threshold": "normalized",
+   "letter_accuracy": 0.9899
+  },
+  {
+   "light": 0.8,
+   "shadow": 0.5,
+   "threshold": "otsu",
+   "letter_accuracy": 0.6941
+  },
+  {
+   "light": 0.8,
+   "shadow": 0.5,
+   "threshold": "adaptive",
+   "letter_accuracy": 0.9899
+  },
+  {
+   "light": 0.8,
+   "shadow": 0.5,
+   "threshold": "normalized",
+   "letter_accuracy": 0.9885
+  }
+ ],
+ "motion_blur": [
+  {
+   "blur_px": 1,
+   "letter_accuracy": 0.9919
+  },
+  {
+   "blur_px": 3,
+   "letter_accuracy": 0.9802
+  },
+  {
+   "blur_px": 5,
+   "letter_accuracy": 0.9608
+  },
+  {
+   "blur_px": 7,
+   "letter_accuracy": 0.9246
+  },
+  {
+   "blur_px": 9,
+   "letter_accuracy": 0.8561
+  },
+  {
+   "blur_px": 11,
+   "letter_accuracy": 0.6646
+  },
+  {
+   "blur_px": 13,
+   "letter_accuracy": 0.4498
+  },
+  {
+   "blur_px": 15,
+   "letter_accuracy": 0.2627
+  }
+ ]
+}

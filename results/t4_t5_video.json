@@ -1,0 +1,198 @@
+{
+ "note": "simulated video 1280x720, 2 CPU cores, times include drawing",
+ "static_8x8": {
+  "frames": 240,
+  "fps_median": 108.3,
+  "ms_95_percentile": 10.2,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.44,
+  "corner_error_px_95": 0.71,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 17.1,
+   "read": 11.5,
+   "search": 11.7,
+   "track": 4.4,
+   "draw": 2.8
+  },
+  "jitter_px_raw": 0.0041,
+  "jitter_px_smoothed": 0.0006
+ },
+ "moving_8x8": {
+  "frames": 240,
+  "fps_median": 102.0,
+  "ms_95_percentile": 12.2,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.57,
+  "corner_error_px_95": 1.04,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 12.0,
+   "read": 8.5,
+   "search": 8.9,
+   "track": 5.3,
+   "draw": 3.6
+  },
+  "jitter_px_raw": 0.0469,
+  "jitter_px_smoothed": 0.0517
+ },
+ "static_12x12": {
+  "frames": 240,
+  "fps_median": 93.1,
+  "ms_95_percentile": 13.1,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.35,
+  "corner_error_px_95": 0.44,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 19.9,
+   "read": 47.2,
+   "search": 12.9,
+   "track": 6.5,
+   "draw": 2.6
+  },
+  "jitter_px_raw": 0.0012,
+  "jitter_px_smoothed": 0.0002
+ },
+ "moving_12x12": {
+  "frames": 240,
+  "fps_median": 76.3,
+  "ms_95_percentile": 15.4,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.55,
+  "corner_error_px_95": 0.97,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 11.3,
+   "read": 25.4,
+   "search": 11.5,
+   "track": 7.8,
+   "draw": 3.5
+  },
+  "jitter_px_raw": 0.0207,
+  "jitter_px_smoothed": 0.0374
+ },
+ "static_16x16": {
+  "frames": 240,
+  "fps_median": 68.5,
+  "ms_95_percentile": 55.5,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.54,
+  "corner_error_px_95": 0.65,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 13.4,
+   "read": 41.2,
+   "search": 11.9,
+   "track": 9.8,
+   "draw": 2.5
+  },
+  "jitter_px_raw": 0.0009,
+  "jitter_px_smoothed": 0.0001
+ },
+ "moving_16x16": {
+  "frames": 240,
+  "fps_median": 55.3,
+  "ms_95_percentile": 61.6,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.59,
+  "corner_error_px_95": 1.16,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 10.7,
+   "read": 43.4,
+   "search": 12.0,
+   "track": 13.1,
+   "draw": 5.2
+  },
+  "jitter_px_raw": 0.0094,
+  "jitter_px_smoothed": 0.0337
+ },
+ "hand_small": {
+  "frames": 240,
+  "fps_median": 89.8,
+  "ms_95_percentile": 37.2,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.3,
+  "corner_error_px_95": 0.41,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 12.0,
+   "read": 26.6,
+   "search": 10.2,
+   "track": 6.9,
+   "draw": 2.8
+  },
+  "jitter_px_raw": 0.0152,
+  "jitter_px_smoothed": 0.0026,
+  "max_covered_share": 0.083,
+  "covered_cells_recognised": 0.974,
+  "free_cells_wrongly_hidden": 0.0
+ },
+ "hand_large": {
+  "frames": 240,
+  "fps_median": 81.1,
+  "ms_95_percentile": 38.6,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.31,
+  "corner_error_px_95": 0.41,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 14.8,
+   "read": 26.3,
+   "search": 13.3,
+   "track": 7.9,
+   "draw": 3.5
+  },
+  "jitter_px_raw": 0.0367,
+  "jitter_px_smoothed": 0.0071,
+  "max_covered_share": 0.361,
+  "covered_cells_recognised": 1.0,
+  "free_cells_wrongly_hidden": 0.0
+ },
+ "motion_blur": {
+  "frames": 240,
+  "fps_median": 73.4,
+  "ms_95_percentile": 42.9,
+  "track_share": 0.975,
+  "full_detection_share": 0.013,
+  "searches": 3,
+  "corner_error_px_median": 0.6,
+  "corner_error_px_95": 1.15,
+  "letters_correct": 1.0,
+  "words_found": 8,
+  "stage_ms": {
+   "detect": 12.9,
+   "read": 34.0,
+   "search": 13.0,
+   "track": 9.2,
+   "draw": 3.3
+  },
+  "jitter_px_raw": 0.0422,
+  "jitter_px_smoothed": 0.0594
+ }
+}

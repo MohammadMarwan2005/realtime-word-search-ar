@@ -1,0 +1,176 @@
+{
+ "cell_size": [
+  {
+   "cell_px": 8,
+   "grid_found": 0.0,
+   "letter_accuracy_when_found": null
+  },
+  {
+   "cell_px": 10,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.4107
+  },
+  {
+   "cell_px": 12,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.5982
+  },
+  {
+   "cell_px": 14,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.7103
+  },
+  {
+   "cell_px": 16,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.8214
+  },
+  {
+   "cell_px": 18,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9048
+  },
+  {
+   "cell_px": 20,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9276
+  },
+  {
+   "cell_px": 24,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9425
+  },
+  {
+   "cell_px": 28,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9643
+  },
+  {
+   "cell_px": 34,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9851
+  },
+  {
+   "cell_px": 40,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  }
+ ],
+ "tilt": [
+  {
+   "tilt_deg": 0,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.994
+  },
+  {
+   "tilt_deg": 15,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  },
+  {
+   "tilt_deg": 30,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9841
+  },
+  {
+   "tilt_deg": 40,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9821
+  },
+  {
+   "tilt_deg": 50,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9792
+  },
+  {
+   "tilt_deg": 55,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9673
+  },
+  {
+   "tilt_deg": 60,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9206
+  },
+  {
+   "tilt_deg": 65,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.7679
+  },
+  {
+   "tilt_deg": 70,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.8442
+  }
+ ],
+ "rotation": [
+  {
+   "rotation_deg": 0,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  },
+  {
+   "rotation_deg": 30,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  },
+  {
+   "rotation_deg": 60,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.994
+  },
+  {
+   "rotation_deg": 90,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9921
+  },
+  {
+   "rotation_deg": 120,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9921
+  },
+  {
+   "rotation_deg": 150,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9921
+  },
+  {
+   "rotation_deg": 180,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9891
+  },
+  {
+   "rotation_deg": 210,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  },
+  {
+   "rotation_deg": 240,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.994
+  },
+  {
+   "rotation_deg": 270,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.994
+  },
+  {
+   "rotation_deg": 300,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  },
+  {
+   "rotation_deg": 330,
+   "grid_found": 1.0,
+   "letter_accuracy_when_found": 0.9931
+  }
+ ],
+ "grid_size": {
+  "tested": 81,
+  "wrong": []
+ },
+ "rejection": {
+  "pictures_without_grid": 60,
+  "wrongly_accepted": 0
+ }
+}
